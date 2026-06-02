@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#FFF">
+
+    <ImageView
+        android:id="@+id/img_logo"
+        android:src="@drawable/logo"
+        android:layout_width="150dp"
+        android:layout_height="150dp"/>
+
+    <TextView
+        android:id="@+id/txt_title"
+        android:text="Sign In"
+        android:textSize="40sp"
+        android:layout_marginTop="20dp"
+        android:fontFamily="@font/poppinsbold"
+        android:textColor="#000000"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/txt_subtitle"
+        android:text="Access to your account"
+        android:textSize="20sp"
+        android:textColor="#FFC100"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+
+
+    <!-- EMAIL -->
+    <LinearLayout
+        android:gravity="center"
+        android:layout_marginTop="15dp"
+        android:layout_marginHorizontal="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/icon_email"
+            android:src="@drawable/user"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/emailId"
+            android:hint="Email or Phone"
+            android:layout_marginLeft="10dp"
+            android:paddingLeft="10dp"
+            android:textColor="#000000"
+            android:fontFamily="@font/poppinslight"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"/>
+    </LinearLayout>
+
+    <!-- PASSWORD -->
+    <LinearLayout
+        android:gravity="center"
+        android:layout_marginTop="15dp"
+        android:layout_marginHorizontal="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/icon_password"
+            android:src="@drawable/atsign"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/password"
+            android:hint="Password"
+            android:layout_marginLeft="10dp"
+            android:paddingLeft="10dp"
+            android:textColor="#000000"
+            android:inputType="textPassword"
+            android:fontFamily="@font/poppinslight"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"/>
+
+    </LinearLayout>
+    <CheckBox
+        android:id="@+id/checkbox_remember"
+        android:layout_marginTop="10dp"
+        android:text="Remember Me"
+        android:fontFamily="@font/poppinslight"
+        android:textSize="16sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <LinearLayout
+        android:id="@+id/btn_login"
+        android:layout_marginTop="15dp"
+        android:layout_marginHorizontal="50dp"
+        android:layout_width="match_parent"
+        android:gravity="center"
+        android:background="@drawable/background_btn"
+        android:layout_height="60dp">
+
+        <TextView
+            android:id="@+id/txt_login"
+            android:text="Sign In"
+            android:textSize="18sp"
+            android:fontFamily="@font/poppinsbold"
+            android:textColor="#FFFFFF"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+
+    <!-- SIGN UP -->
+
+
+    <TextView
+        android:id="@+id/txt_forgot"
+        android:text="Forgot Password?"
+        android:textColor="#2454F8"
+        android:textSize="14sp"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <LinearLayout
+        android:layout_marginTop="15dp"
+        android:layout_marginHorizontal="40dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <View
+            android:layout_weight="1"
+            android:layout_height="1dp"
+            android:background="#CCCCCC"
+            android:layout_width="0dp"/>
+
+        <TextView
+            android:text="  or sign in with  "
+            android:textSize="14sp"
+            android:textColor="#888888"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <View
+            android:layout_weight="1"
+            android:layout_height="1dp"
+            android:background="#CCCCCC"
+            android:layout_width="0dp"/>
+    </LinearLayout>
+
+    <ImageView
+        android:src="@drawable/group53"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <LinearLayout
+        android:layout_marginTop="15dp"
+        android:layout_marginHorizontal="50dp"
+        android:layout_width="match_parent"
+        android:gravity="center"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/txt_acc"
+            android:text="@string/acc"
+            android:textSize="16sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/sign_up"
+            android:text="@string/signup"
+            android:textSize="16sp"
+            android:textColor="#2454F8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+</LinearLayout>
+

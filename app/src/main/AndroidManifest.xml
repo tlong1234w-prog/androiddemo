@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyHome"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+
+        <!-- Màn hình khởi đầu 1: Đặt làm Launcher -->
+        <activity
+            android:name=".FlashScreenActivity1"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Các màn hình tiếp theo trong luồng -->
+        <activity android:name=".FlashScreenActivity2" android:exported="false" />
+        <activity android:name=".FlashScreenActivity3" android:exported="false" />
+        <activity android:name=".SignInActivity" android:exported="false" />
+
+        <!-- Các Activity khác -->
+        <activity android:name=".Detail" android:exported="false" />
+        <activity android:name=".Success" android:exported="false" />
+        <activity android:name=".PaymentActivity" android:exported="false" />
+        <activity android:name=".ForgotPasswordActivity" android:exported="false" />
+        <activity android:name=".Register" android:exported="false" />
+        <activity android:name=".Order_Details" android:exported="false" />
+        <activity android:name=".Shop" android:exported="false" />
+        <activity android:name=".CreatePasswordActivity" android:exported="false" />
+        <activity android:name=".VerifyActivity" android:exported="false" />
+        <activity android:name=".MainActivity" android:exported="false" />
+        <activity android:name=".LoadingActivity" android:exported="false" />
+        <activity android:name=".MessageDetailActivity" android:exported="false" />
+        <activity android:name=".HelpActivity" android:exported="false" />
+        <activity android:name=".CallingActivity" android:exported="false" />
+        <activity android:name=".WishlistActivity" android:exported="false" />
+        <activity android:name=".NotificationActivity" android:exported="false" />
+        <activity android:name=".BalanceActivity" android:exported="false" />
+        <activity android:name=".TopUpActivity" android:exported="false" />
+        <activity android:name=".BalanceSuccessActivity" android:exported="false" />
+        <activity android:name=".RewardActivity" android:exported="false" />
+        <activity android:name=".InviteActivity" android:exported="false" />
+        <activity android:name=".GiftCardActivity" android:exported="false" />
+        <activity android:name=".AddGiftCardActivity" android:exported="false" />
+        <activity android:name=".BuyGiftCardActivity" android:exported="false" />
+        <activity android:name=".GiftCardSuccessActivity" android:exported="false" />
+        <activity android:name=".MyInformationActivity" android:exported="false" />
+        <activity android:name=".AddressActivity" android:exported="false" />
+        <activity android:name=".PaymentListActivity" android:exported="false" />
+        <activity android:name=".LinkBankActivity" android:exported="false" />
+        <activity android:name=".PaymentSuccessActivity" android:exported="false" />
+        <activity android:name=".CafeFollowingActivity" android:exported="false" />
+        <activity android:name=".SettingActivity" android:exported="false" />
+        <activity android:name=".EarnPointActivity" android:exported="false" />
+        <activity android:name=".ChangePasswordActivity" android:exported="false" />
+        <activity android:name=".AboutUsActivity" android:exported="false" />
+        <activity android:name=".PolicyActivity" android:exported="false" />
+        <activity android:name=".TermsActivity" android:exported="false" />
+        <activity android:name=".AboutCompanyActivity" android:exported="false" />
+        <activity android:name=".FAQsActivity" android:exported="false" />
+
+    </application>
+</manifest>

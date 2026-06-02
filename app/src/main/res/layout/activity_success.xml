@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#FFFFFF"
+    android:padding="20dp">
+
+    <!-- Ảnh GIF thành công -->
+    <pl.droidsonroids.gif.GifImageView
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@drawable/a22"
+        tools:ignore="MissingClass" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Thanh toán thành công!"
+        android:fontFamily="@font/poppinsbold"
+        android:textSize="24sp"
+        android:textColor="#55B41A"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Đơn hàng của bạn đang được xử lý."
+        android:fontFamily="@font/poppinslight"
+        android:textColor="#888888"
+        android:textSize="14sp"
+        android:layout_marginTop="10dp"/>
+
+    <!-- Nút thoát thực sự -->
+    <Button
+        android:id="@+id/btn_close"
+        android:layout_width="150dp"
+        android:layout_height="55dp"
+        android:layout_marginTop="40dp"
+        android:text="VỀ TRANG CHỦ"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#FF045F"
+        android:fontFamily="@font/poppinsbold" />
+
+</LinearLayout>

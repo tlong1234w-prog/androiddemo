@@ -1,0 +1,29 @@
+package com.example.myhome.model;
+
+import java.io.Serializable;
+
+public class Product implements Serializable {
+    private int id;
+    private String name;
+    private String description;
+    private String price;
+    private int qty;
+    private String imageBase64;
+
+    public Product(int id, String name, String description, String price, int qty, String imageBase64) {
+        this.id = id;
+        this.name = name;
+        this.description = description;
+        this.price = price;
+        this.qty = qty;
+        this.imageBase64 = imageBase64;
+    }
+
+    // Getters
+    public int getId() { return id; }
+    public String getName() { return name; }
+    public String getDescription() { return description; }
+    public String getPrice() { return price; }
+    public int getQty() { return qty; }
+    public String getImageBase64() { return imageBase64; }
+}
